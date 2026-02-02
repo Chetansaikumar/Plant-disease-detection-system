@@ -1,0 +1,6 @@
+tensorflow==2.20.0
+numpy==2.1.0 # Updated for explicit Python 3.13 support
+streamlit==1.50.0
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
